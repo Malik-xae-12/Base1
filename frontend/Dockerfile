@@ -9,9 +9,8 @@ RUN npm install
 # Copy application code
 COPY . .
 
-# Pass VITE_API_URL as a build argument
-ARG VITE_API_URL
-ENV VITE_API_URL=$VITE_API_URL
+# Copy your production env file so Vite uses it during the build!
+COPY .env.production .env
 
 # Build the React app
 RUN npm run build
