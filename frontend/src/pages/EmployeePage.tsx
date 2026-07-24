@@ -7,7 +7,7 @@ import {
   getEmployees,
   updateEmployee,
   deleteEmployee,
-} from "../services/employeeapi";
+} from "../services/employeeApi";
 
 import type { Employee } from "../types/Employee";
 
